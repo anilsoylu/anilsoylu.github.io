@@ -22,7 +22,7 @@
 
       <main>
         <h1>PrintScan Privacy Policy</h1>
-        <p class="meta">Effective 15 September 2026.</p>
+        <p class="meta">Effective 17 December 2026. This version describes PrintScan 1.0.1.</p>
 
         <p>
           PrintScan is an iPhone app published by Anıl Soylu. This policy covers
@@ -96,27 +96,48 @@
           view-hierarchy capture and personally identifying information are all
           turned off in the app's configuration, so no part of a scanned page can
           be attached to a report. Document titles and folder names are stripped
-          from the diagnostic breadcrumbs before a report is sent.
+          from the diagnostic breadcrumbs before a report is sent, and network
+          requests are not recorded in the breadcrumbs. To group crashes, Sentry
+          also receives a random identifier generated on your iPhone the first
+          time the app starts. It is tied to no account and a reinstall creates
+          a new one.
           <a href="https://sentry.io/privacy/">Sentry privacy policy</a>.
         </p>
 
         <h3>PostHog — anonymous product analytics</h3>
         <p>
           PostHog receives a small fixed set of events so I can see which features
-          are used: a scan finishing, a signature being applied, a print starting,
-          the paywall appearing, a purchase completing and a restore completing.
+          are used: scans finished and scans cancelled, your answer to the camera
+          permission prompt, signatures applied, prints started and finished, the
+          paywall being shown and dismissed, purchases and restores, a change of
+          app icon, and the onboarding steps along with the print goal you
+          picked. It also receives the name of each screen you view, from a fixed
+          list of screen names, and app lifecycle events: installed, updated,
+          opened and backgrounded, with the app version and build.
+        </p>
+        <p>
           Each event carries counts and fixed values such as the page count, the
           chosen layout, and where the action started from. No document title,
           file name, recognised text or anything you typed or drew is ever
-          included.
+          included. Every event also carries the device context PostHog's SDK adds
+          automatically: the OS version, device model, locale, time zone and
+          network type (Wi-Fi or cellular).
         </p>
         <p>
           Events go to PostHog's EU region. Every event is sent with IP-based
           location lookup disabled, so no location is derived from it, and the
           project discards the client IP address on ingest rather than storing it
-          with the event. No profile is created for you: the app never identifies
-          a user and screen-view autocapture is off.
+          with the event. For installs from the App Store no person profile is
+          created: the app never identifies a user and screen-view autocapture
+          is off. Installs from TestFlight and App Review carry a test-user mark
+          so they can be left out of the statistics.
           <a href="https://posthog.com/privacy">PostHog privacy policy</a>.
+        </p>
+        <p>
+          <strong>Opting out.</strong> In Settings &gt; Privacy, "Share anonymous
+          usage data" is on by default. Turn it off and no analytics are sent at
+          all, neither events nor screen views. The choice is remembered. It does
+          not affect crash reports or the purchase check described here.
         </p>
 
         <h3>RevenueCat — subscriptions</h3>
@@ -126,7 +147,9 @@
           the purchase and renewal state of the subscription so the app can answer
           whether this install is entitled to the paid features. The app never
           sets a user ID, so RevenueCat holds only an anonymous per-install
-          identifier.
+          identifier. RevenueCat's SDK also sends Apple's per-vendor identifier
+          (identifierForVendor). It does not send the advertising identifier, and nothing is
+          used for tracking.
           <a href="https://www.revenuecat.com/privacy/"
             >RevenueCat privacy policy</a
           >.
@@ -148,7 +171,7 @@
           </tr>
           <tr>
             <td>Product interaction and other usage data</td>
-            <td>Analytics (PostHog)</td>
+            <td>Analytics (PostHog); can be turned off in Settings</td>
           </tr>
           <tr>
             <td>Crash, performance and other diagnostic data</td>
