@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Incumbent — Privacy Policy</title>
+    <meta
+      name="description"
+      content="What the Incumbent game for iPhone keeps on your device and the anonymous statistics it sends."
+    />
+    <link rel="stylesheet" href="../../style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="site-header">
+        <a class="home" href="../../index.html">Anıl Soylu</a>
+        <nav>
+          <a href="index.html">Incumbent privacy</a>
+        </nav>
+      </header>
+
+      <main>
+        <h1>Incumbent Privacy Policy</h1>
+        <p class="meta">
+          Effective 19 December 2026. This version describes Incumbent 0.0.1,
+          the test build distributed through TestFlight.
+        </p>
+
+        <p>
+          Incumbent is an iPhone game published by Anıl Soylu. There is no
+          Incumbent account, no sign-in, no in-app purchase and no Incumbent
+          server. The game asks for no permissions.
+        </p>
+
+        <h2>Your game stays on the device</h2>
+        <p>
+          Your presidency, every decision you sign, the name, form of address
+          and portrait you choose in the register, and your settings are stored
+          in the app's own database on your iPhone. They are never uploaded.
+          "Delete all game data" in Settings erases them, and so does deleting
+          the app.
+        </p>
+
+        <h2>Anonymous statistics</h2>
+        <p>
+          So I can see whether the game works for players (for example, how
+          many come back the next day and where they stop), the game sends
+          counts of what happens in it to PostHog, an analytics service, in its
+          EU region. These events are sent:
+        </p>
+        <ul>
+          <li>The app being installed, opened and closed, with the session length and the time the app took to start.</li>
+          <li>One event per day you play, with how many days you have played and how long since the last time.</li>
+          <li>Milestones of the first session: taking the oath, filling in the register (only whether a name was given and whether a portrait was chosen, never the name or the portrait), reading the first report, reaching months 5 and 12, and the midterm result.</li>
+          <li>Each signed month: the month number, the cards on the desk and the choice made on each, the drawers you opened, the time spent and the state of the country in words such as "steady" or "low".</li>
+          <li>Election results: the vote share and whether you won.</li>
+          <li>The game's screens you open, from a fixed list of screen names.</li>
+          <li>A change of a setting, such as language or haptics.</li>
+          <li>A note that the previous session ended unexpectedly, with the screen that was open, and the result of restoring a save.</li>
+        </ul>
+        <p>
+          Every event also carries the app version, the update and content
+          versions, the game language, the iOS version and whether the build is
+          a test build. The app-start event adds the device family (for example
+          "iPhone 15"), not the exact model.
+        </p>
+        <p>
+          <strong>No identifier.</strong> The game does not create or send any
+          ID for you or your device. Each event gets a new random ID that is
+          used once and never stored, so two events cannot be tied together or
+          to you. Numbers such as how many days you have played are counted on
+          your iPhone and sent only as counts. The game does not read the
+          advertising identifier or the vendor identifier. Events are sent with
+          location lookup turned off, PostHog creates no person profile, and the
+          project discards the IP address on arrival instead of storing it.
+          Nothing you type is sent.
+          <a href="https://posthog.com/privacy">PostHog privacy policy</a>.
+        </p>
+        <p>
+          <strong>Turning it off.</strong> In Settings, under Privacy,
+          "Anonymous statistics" is on by default. Turn it off and nothing more
+          is sent; events still waiting to be sent are deleted. Turning it on
+          again sends only what happens from then on.
+        </p>
+        <p>
+          This version sends no crash reports. If a later version adds them,
+          this page will say so before that version is released.
+        </p>
+
+        <h2>Data collection summary</h2>
+        <p>Nothing is linked to your identity and nothing is used for tracking.</p>
+        <table>
+          <tr>
+            <th>Data</th>
+            <th>Purpose</th>
+          </tr>
+          <tr>
+            <td>Product interaction and other usage data</td>
+            <td>Analytics (PostHog); can be turned off in Settings</td>
+          </tr>
+          <tr>
+            <td>Other diagnostic data (an unexpected end of the previous session)</td>
+            <td>Analytics (PostHog); can be turned off in Settings</td>
+          </tr>
+        </table>
+        <p>
+          Contact information, location, contacts, identifiers, purchases,
+          browsing history and user content are not collected.
+        </p>
+
+        <h2>Retention</h2>
+        <p>
+          Statistics are kept by PostHog under its retention schedule, linked
+          above. Because they carry no identifier, they cannot be traced back
+          to a person, so they cannot be looked up or deleted for one on
+          request. Everything else lives only on your iPhone, for as long as you
+          keep it there.
+        </p>
+
+        <h2>Children</h2>
+        <p>
+          Incumbent is not directed at children and does not knowingly collect
+          data from them.
+        </p>
+
+        <h2>Changes</h2>
+        <p>
+          If this policy changes, the updated version is published on this page
+          with a new effective date, before the app version it describes is
+          released.
+        </p>
+
+        <h2>Contact</h2>
+        <p>
+          Questions about this policy go to
+          <a href="mailto:business.anilsoylu@gmail.com">business.anilsoylu@gmail.com</a>.
+        </p>
+      </main>
+
+      <footer class="site-footer">
+        <a href="../../index.html">Anıl Soylu</a>
+        <a href="index.html">Incumbent privacy</a>
+      </footer>
+    </div>
+  </body>
+</html>
