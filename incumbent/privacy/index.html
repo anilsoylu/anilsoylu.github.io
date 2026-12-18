@@ -106,6 +106,20 @@
           off and no error report is sent either.
         </p>
 
+        <h2>Game updates</h2>
+        <p>
+          Small fixes reach the game without a new download through Expo's EAS
+          Update service. When the game starts, it asks Expo whether an update
+          is waiting. With that request it sends the app and update versions
+          and a random ID that Expo's software creates on your iPhone the first
+          time it checks, so Expo can count how many installs use updates. The
+          ID is not linked to the statistics or error reports above, is never
+          combined with them, and is not used for tracking. Deleting the app
+          deletes it. Because updates keep the game working, this check runs
+          even when "Anonymous statistics" is off.
+          <a href="https://expo.dev/privacy">Expo privacy policy</a>.
+        </p>
+
         <h2>Data collection summary</h2>
         <p>Nothing is linked to your identity and nothing is used for tracking.</p>
         <table>
@@ -121,9 +135,13 @@
             <td>Crash data and other diagnostic data</td>
             <td>App functionality (Sentry error reports) and analytics (PostHog); can be turned off in Settings</td>
           </tr>
+          <tr>
+            <td>A random update-check ID (device ID)</td>
+            <td>App functionality (Expo EAS Update)</td>
+          </tr>
         </table>
         <p>
-          Contact information, location, contacts, identifiers, purchases,
+          Contact information, location, contacts, purchases,
           browsing history and user content are not collected.
         </p>
 
