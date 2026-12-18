@@ -6,7 +6,7 @@
     <title>Incumbent — Privacy Policy</title>
     <meta
       name="description"
-      content="What the Incumbent game for iPhone keeps on your device and the anonymous statistics it sends."
+      content="What the Incumbent game for iPhone keeps on your device and the anonymous statistics and error reports it sends."
     />
     <link rel="stylesheet" href="../../style.css" />
   </head>
@@ -82,9 +82,28 @@
           is sent; events still waiting to be sent are deleted. Turning it on
           again sends only what happens from then on.
         </p>
+
+        <h2>Error reports</h2>
         <p>
-          This version sends no crash reports. If a later version adds them,
-          this page will say so before that version is released.
+          When the game hits an error or crashes in its code, a report goes to
+          Sentry, an error-reporting service, in its EU region. The report holds
+          what is needed to find the fault: the error message and where in the
+          code it happened, the app and update versions, the iOS version, the
+          device model, and a short trail of the game's own steps before the
+          error (such as which screen opened).
+        </p>
+        <p>
+          It holds no identifier for you or your device, no device name and no
+          time zone, no screenshot and nothing you typed: the trail leaves out
+          taps and the game's log text, and personal data collection is off in
+          the app. The project is set to discard the IP address instead of
+          storing it. Sentry receives no usage or performance data from the
+          game, only error reports.
+          <a href="https://sentry.io/privacy/">Sentry privacy policy</a>.
+        </p>
+        <p>
+          The "Anonymous statistics" switch covers error reports too: turn it
+          off and no error report is sent either.
         </p>
 
         <h2>Data collection summary</h2>
@@ -99,8 +118,8 @@
             <td>Analytics (PostHog); can be turned off in Settings</td>
           </tr>
           <tr>
-            <td>Other diagnostic data (an unexpected end of the previous session)</td>
-            <td>Analytics (PostHog); can be turned off in Settings</td>
+            <td>Crash data and other diagnostic data</td>
+            <td>App functionality (Sentry error reports) and analytics (PostHog); can be turned off in Settings</td>
           </tr>
         </table>
         <p>
@@ -110,8 +129,9 @@
 
         <h2>Retention</h2>
         <p>
-          Statistics are kept by PostHog under its retention schedule, linked
-          above. Because they carry no identifier, they cannot be traced back
+          Statistics and error reports are kept by PostHog and Sentry under
+          their own retention schedules, linked above. Because they carry no
+          identifier, they cannot be traced back
           to a person, so they cannot be looked up or deleted for one on
           request. Everything else lives only on your iPhone, for as long as you
           keep it there.
