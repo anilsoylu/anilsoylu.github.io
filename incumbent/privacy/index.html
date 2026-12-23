@@ -24,8 +24,9 @@
       <main>
         <h1>Incumbent Privacy Policy</h1>
         <p class="meta">
-          Effective 19 December 2026. This version describes Incumbent 0.0.1,
-          the test build distributed through TestFlight.
+          Effective 24 December 2026. This version describes Incumbent 0.0.3,
+          the test build distributed through TestFlight. Inside the app the game
+          is called Başkan Fabrikası.
         </p>
 
         <p>
@@ -36,33 +37,29 @@
 
         <h2>Your game stays on the device</h2>
         <p>
-          Your presidency, every decision you sign, the name, form of address
-          and portrait you choose in the register, and your settings are stored
-          in the app's own database on your iPhone. They are never uploaded.
-          "Delete all game data" in Settings erases them, and so does deleting
-          the app.
+          The run you are playing, your finished runs, what you have learned
+          about each candidate and your settings are stored in the app's own
+          database on your iPhone. The saved game is never uploaded. Deleting
+          the app erases it.
         </p>
 
         <h2>Anonymous statistics</h2>
         <p>
           So I can see whether the game works for players (for example, how
-          many come back the next day and where they stop), the game sends
+          many start a second run), the game sends
           counts of what happens in it to PostHog, an analytics service, in its
           EU region. These events are sent:
         </p>
         <ul>
           <li>The app being installed, opened and closed, with the session length and the time the app took to start.</li>
           <li>One event per day you play, with how many days you have played and how long since the last time.</li>
-          <li>Milestones of the first session: taking the oath, filling in the register (only whether a name was given and whether a portrait was chosen, never the name or the portrait), reading the first report, reaching months 5 and 12, and the midterm result.</li>
-          <li>Each signed month: the month number, the cards on the desk and the choice made on each, the drawers you opened, the time spent and the state of the country in words such as "steady" or "low".</li>
-          <li>Election results: the vote share and whether you won.</li>
-          <li>The game's screens you open, from a fixed list of screen names.</li>
-          <li>A change of a setting, such as language or haptics.</li>
-          <li>A note that the previous session ended unexpectedly, with the screen that was open, and the result of restoring a save.</li>
+          <li>Starting a run: the candidate and the job, roughly how many runs you have played (such as "2" or "3-5"), and the time since the last one ended.</li>
+          <li>Finishing a run: the same candidate, job and run count, how it ended, which of the three goals were met, how high the candidate got, how many files you held and how long you played.</li>
+          <li>Leaving a run unfinished for a day or more: the candidate, job and run count, how high the candidate had got and how long you had played. It is sent the next time you open the game.</li>
+          <li>A note that the previous session ended unexpectedly, with the app and update version that was running.</li>
         </ul>
         <p>
-          Every event also carries the app version, the update and content
-          versions, the game language, the iOS version and whether the build is
+          Every event also carries the app version, the update version, the game language, the iOS version and whether the build is
           a test build. The app-start event adds the device family (for example
           "iPhone 15"), not the exact model.
         </p>
@@ -79,8 +76,8 @@
           <a href="https://posthog.com/privacy">PostHog privacy policy</a>.
         </p>
         <p>
-          <strong>Turning it off.</strong> In Settings, under Privacy,
-          "Anonymous statistics" is on by default. Turn it off and nothing more
+          <strong>Turning it off.</strong> In Settings,
+          "Anonim istatistikler" (anonymous statistics) is on by default. Turn it off and nothing more
           is sent; events still waiting to be sent are deleted. Turning it on
           again sends only what happens from then on.
         </p>
