@@ -6,7 +6,7 @@
     <title>Incumbent — Privacy Policy</title>
     <meta
       name="description"
-      content="What the Incumbent game for iPhone keeps on your device and the anonymous statistics and error reports it sends."
+      content="What the Incumbent game for iPhone keeps on your device and what it sends: anonymous statistics, error reports, update checks and purchases."
     />
     <link rel="stylesheet" href="../../style.css" />
   </head>
@@ -24,23 +24,43 @@
       <main>
         <h1>Incumbent Privacy Policy</h1>
         <p class="meta">
-          Effective 24 December 2026. This version describes Incumbent 0.0.3,
-          the test build distributed through TestFlight. Inside the app the game
-          is called Başkan Fabrikası.
+          Effective 25 December 2026. This version describes the builds of
+          Incumbent released from this date on. The 0.0.3 test build of
+          24 December 2026 sends less and asks for no permissions. Inside the
+          app the game is called Başkan Fabrikası in Turkish and President
+          Factory in English.
         </p>
 
         <p>
           Incumbent is an iPhone game published by Anıl Soylu. There is no
-          Incumbent account, no sign-in, no in-app purchase and no Incumbent
-          server. The game asks for no permissions.
+          Incumbent account, no sign-in and no Incumbent server. The game asks
+          for two permissions, both optional: notifications and adding a
+          picture to your photos.
         </p>
 
         <h2>Your game stays on the device</h2>
         <p>
-          The run you are playing, your finished runs, what you have learned
-          about each candidate and your settings are stored in the app's own
-          database on your iPhone. The saved game is never uploaded. Deleting
-          the app erases it.
+          The run you are playing, your finished runs, the days you have
+          played, your goals, your own candidate with the name you typed, and
+          your settings are stored in the app's own database on your iPhone.
+          The saved game is never uploaded. Deleting the app erases it.
+        </p>
+
+        <h2>Permissions</h2>
+        <p>
+          <strong>Notifications.</strong> If you ask for it, the game reminds
+          you in the evening that the job of the day is still open. Your iPhone
+          schedules the reminder itself. No server is involved and no push
+          token is created. You can turn it off in the game's Settings or in
+          the iOS settings.
+        </p>
+        <p>
+          <strong>Photos.</strong> When you share a finished president, the
+          game makes a picture on your iPhone and opens the iOS share sheet.
+          iOS asks for this permission if you choose "Save Image". It only lets
+          the game add a picture; the game cannot see your photos. The picture
+          goes only where you send it. It can show the name you gave your own
+          candidate, which is hidden unless you turn it on.
         </p>
 
         <h2>Anonymous statistics</h2>
@@ -51,40 +71,46 @@
           EU region. These events are sent:
         </p>
         <ul>
-          <li>The app being installed, opened and closed, with the session length and the time the app took to start.</li>
-          <li>One event per day you play, with how many days you have played and how long since the last time.</li>
-          <li>Starting a run: the candidate and the job, roughly how many runs you have played (such as "2" or "3-5"), and the time since the last one ended.</li>
-          <li>Finishing a run: the same candidate, job and run count, how it ended, which of the three goals were met, how high the candidate got, how many files you held and how long you played.</li>
-          <li>Leaving a run unfinished for a day or more: the candidate, job and run count, how high the candidate had got and how long you had played. It is sent the next time you open the game.</li>
+          <li>The app being installed, opened and closed, with the session length, the time the app took to start and the stage your run was at.</li>
+          <li>One event per day you play, with the week you installed the game, how many days you have played, how long since the last time and roughly how many runs you have finished.</li>
+          <li>Starting a run: the candidate and the job, roughly how many runs you have played (such as "2" or "3-5"), whether it is a job of the day, whether you play your own candidate (never the name), and the time since the last run ended.</li>
+          <li>Reaching the next stage, finishing a run, or leaving one unfinished for a day or more: the same details, the stage and how long you played. A finished run adds how it ended, which of its three ticks it earned and how many files you held. An unfinished run is reported the next time you open the game.</li>
+          <li>Meeting a goal: which one, and roughly how many runs you have finished.</li>
+          <li>The game asking iOS to show its rating window, with roughly how many runs you have finished. The game is not told whether you rated it.</li>
+          <li>Your answer to the reminder offer (no, allowed or denied), and opening the game from a reminder.</li>
+          <li>Opening the share sheet: from which screen, the ending on the picture and whether the name was hidden. Not where you sent it.</li>
+          <li>Opening the shop and from which screen; a purchase or a restore, with the product and whether it went through. No price and no transaction number.</li>
           <li>A note that the previous session ended unexpectedly, with the app and update version that was running.</li>
         </ul>
         <p>
           Every event also carries the app version, the update version, the game language, the iOS version and whether the build is
           a test build. The app-start event adds the device family (for example
-          "iPhone 15"), not the exact model.
+          "iPhone 15"), not the exact model. The time of an event is rounded down
+          to the hour.
         </p>
         <p>
-          <strong>No identifier.</strong> The game does not create or send any
-          ID for you or your device. Each event gets a new random ID that is
-          used once and never stored, so two events cannot be tied together or
-          to you. Numbers such as how many days you have played are counted on
-          your iPhone and sent only as counts. The game does not read the
-          advertising identifier or the vendor identifier. Events are sent with
-          location lookup turned off, PostHog creates no person profile, and the
-          project discards the IP address on arrival instead of storing it.
-          Nothing you type is sent.
+          <strong>No identifier.</strong> The statistics carry no ID for you or
+          your device. Each event gets a new random ID that is used for that
+          event only, so two events cannot be tied together or to you. Numbers
+          such as how many days you have played are counted on your iPhone and
+          sent only as counts. The statistics use neither the advertising
+          identifier nor the vendor identifier. Events are sent with location
+          lookup turned off, PostHog creates no person profile, and the project
+          discards the IP address on arrival instead of storing it. Nothing you
+          type is sent.
           <a href="https://posthog.com/privacy">PostHog privacy policy</a>.
         </p>
         <p>
           <strong>Turning it off.</strong> In Settings,
-          "Anonim istatistikler" (anonymous statistics) is on by default. Turn it off and nothing more
-          is sent; events still waiting to be sent are deleted. Turning it on
+          "Anonymous statistics" ("Anonim istatistikler" in Turkish) is on by
+          default. Turn it off and no more statistics are sent; events still waiting to be sent are deleted. Turning it on
           again sends only what happens from then on.
         </p>
 
         <h2>Error reports</h2>
         <p>
-          When the game hits an error or crashes in its code, a report goes to
+          When the game hits an error or crashes in its code, or cannot read or
+          save your game, a report goes to
           Sentry, an error-reporting service, in its EU region. The report holds
           what is needed to find the fault: the error message and where in the
           code it happened, the app and update versions, the iOS version, the
@@ -94,7 +120,8 @@
         <p>
           It holds no identifier for you or your device, no device name and no
           time zone, no screenshot and nothing you typed: the trail leaves out
-          taps and the game's log text, and personal data collection is off in
+          taps and the game's log text, file paths and quoted text are cut out
+          of the messages, and personal data collection is off in
           the app. The project is set to discard the IP address instead of
           storing it. Sentry receives no usage or performance data from the
           game, only error reports.
@@ -119,6 +146,33 @@
           <a href="https://expo.dev/privacy">Expo privacy policy</a>.
         </p>
 
+        <h2>Purchases</h2>
+        <p>
+          No build released so far sells anything. This section applies from
+          the first version that has a shop.
+        </p>
+        <p>
+          You buy from Apple, and I never see your name, your Apple Account or
+          your payment details. The game uses RevenueCat, a purchase service,
+          to check what you own and to restore it. In a version with a shop, the
+          game contacts RevenueCat when it starts, even if you have bought
+          nothing. RevenueCat then receives:
+        </p>
+        <ul>
+          <li>A random ID that its software creates on your iPhone.</li>
+          <li>Apple's identifier for vendor, an ID that is the same in all apps from one publisher on your iPhone. It is not the advertising identifier.</li>
+          <li>Your purchases in this game, as Apple records them.</li>
+          <li>The app and iOS versions, the device model, the language settings and the country of your App Store.</li>
+        </ul>
+        <p>
+          RevenueCat uses the IP address to work out a country and says it does
+          not keep the address. It stores its data in the United States. This
+          data is not combined with the statistics or error reports above and is
+          not used for tracking. Because the shop cannot work without it, the
+          "Anonymous statistics" switch does not turn it off.
+          <a href="https://www.revenuecat.com/privacy">RevenueCat privacy policy</a>.
+        </p>
+
         <h2>Data collection summary</h2>
         <p>Nothing is linked to your identity and nothing is used for tracking.</p>
         <table>
@@ -138,10 +192,18 @@
             <td>A random update-check ID (device ID)</td>
             <td>App functionality (Expo EAS Update)</td>
           </tr>
+          <tr>
+            <td>Purchase history</td>
+            <td>App functionality and analytics (RevenueCat); analytics (PostHog), which can be turned off in Settings. Only in versions with a shop</td>
+          </tr>
+          <tr>
+            <td>RevenueCat's random ID and Apple's identifier for vendor (device ID)</td>
+            <td>App functionality (RevenueCat). Only in versions with a shop</td>
+          </tr>
         </table>
         <p>
-          Contact information, location, contacts, purchases,
-          browsing history and user content are not collected.
+          Contact information, precise location, contacts, photos, browsing
+          history and user content are not collected.
         </p>
 
         <h2>Retention</h2>
@@ -150,7 +212,16 @@
           their own retention schedules, linked above. Because they carry no
           identifier, they cannot be traced back
           to a person, so they cannot be looked up or deleted for one on
-          request. Everything else lives only on your iPhone, for as long as you
+          request.
+        </p>
+        <p>
+          RevenueCat keeps the record of a purchase so that it can be restored.
+          To have it deleted, write to the address below with the order number
+          from Apple's receipt, so that I can find it. After that the purchase
+          may have to be restored again in the game.
+        </p>
+        <p>
+          Everything else lives only on your iPhone, for as long as you
           keep it there.
         </p>
 
