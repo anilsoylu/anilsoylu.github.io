@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy | Cynthe</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<h1>Privacy policy</h1>
+<p class="meta">Last updated: 28 December 2026</p>
+<p><a href="../de/privacy/">Deutsche Fassung</a> · <a href="../impressum/">Impressum</a></p>
+<p>This policy explains how the Cynthe iPhone app handles personal data. In short: no account. We never receive your health data. What you log stays on your phone.</p>
+<p>Cynthe is a personal log, not a doctor. It is not a medical device. It does not diagnose or treat anything. Talk to your doctor before making health decisions.</p>
+<h2>1. Who is responsible</h2>
+<p>The controller under the GDPR is:</p>
+<p>Anıl Soylu, e-mail: business.anilsoylu@gmail.com</p>
+<p>Write to this address for any privacy question.</p>
+<h2>2. Your health logs stay on your device</h2>
+<p>Everything you log (periods, flow, symptoms, moods, temperatures, tests, notes, pill and life events, reminders and settings) is stored on your iPhone. There is no account and no copy on our servers. We cannot see this data and cannot give it back to you if you lose it. Reminders are local notifications scheduled on your phone. The widgets show a small summary that Cynthe writes into a shared folder of the app on your phone (an App Group), so the widgets can read it. It never leaves the phone by itself.</p>
+<h2>3. iCloud and device backups</h2>
+<p>Cynthe itself writes nothing to iCloud. If you have iCloud Backup turned on for your iPhone, the iPhone includes Cynthe's data in its own backup. This covers the Cynthe database and the widget summary in the shared folder. That backup is made by Apple, under your own Apple Account, and Apple is responsible for it. You can turn it off in iPhone Settings.</p>
+<h2>4. Encrypted backup file</h2>
+<p>In Settings &gt; Privacy &amp; data &gt; Data &amp; backup you can create a backup file ("Save backup file") locked with a passphrase you choose. The file is created on your phone and goes only where you send it through the share sheet. We never receive it. We cannot recover the passphrase, and without it nobody can open the file. The file format is documented, so the backup is not tied to Cynthe.</p>
+<h2>5. CSV export and doctor report</h2>
+<p>With Cynthe Plus you can make a CSV file of your logs (Settings &gt; Privacy &amp; data &gt; Data &amp; backup &gt; Export CSV) or a PDF report for your doctor (Insights &gt; Doctor report). Both are created on your phone, are not encrypted, and go only where you send them through the share sheet. Cynthe deletes its temporary copy when the share sheet closes. We never receive them.</p>
+<h2>6. Apple Health</h2>
+<p>Apple Health (HealthKit) is optional and off until you turn it on (Settings &gt; Privacy &amp; data &gt; Data &amp; backup &gt; Apple Health). If you allow it, Cynthe can:</p>
+<ul>
+<li>write periods and flow, spotting, basal body temperature, ovulation tests, cervical fluid, sexual activity, pregnancy tests, mood (as State of Mind) and the symptoms acne, hair thinning, bloating, cramps, pelvic pain, fatigue, headache, breast tenderness and nausea to Apple Health;</li>
+<li>read back what it wrote, so it can update an entry instead of saving it twice;</li>
+<li>read periods recorded by other apps, only if you turn on "Read periods from Health".</li>
+</ul>
+<p>Notes, pill, pregnancy and life events are not written to Apple Health. Health data is never sent to us, to any analytics or crash service, or to anyone else, and it is not used for marketing or advertising. Periods read from Health appear in your calendar and, if you make one, in your CSV file or doctor report. They leave your phone only in a file you choose to share. You can change access at any time in the Health app or in iPhone Settings. Turning sync off keeps what is already in Health. "Remove Cynthe's data from Health" deletes what Cynthe saved there.</p>
+<h2>7. Morning check-in on the Lock Screen (optional server)</h2>
+<p>Reminders need no server. There is one optional exception. If you use the Ovulation signals tracking mode, turn on "Show on the Lock Screen" and then turn on "Start it when Cynthe is closed" (Settings &gt; Reminders), Cynthe registers with our server. The switch is off by default.</p>
+<p>What the server stores, one row per installation:</p>
+<ul>
+<li>a random device code made by the app;</li>
+<li>a hash of a random secret that stays on your phone;</li>
+<li>the push code that Apple's system gives the app for starting the Lock Screen check-in;</li>
+<li>whether the app is a test or a store build;</li>
+<li>your check-in time and your time zone;</li>
+<li>the day your phone started the check-in itself, the last day we asked Apple to start it, and the time of the last update.</li>
+</ul>
+<p>We use this only to ask Apple to show the "Morning check-in" on your Lock Screen at your chosen time, once a day. The server holds no name, e-mail address, account, health data, cycle dates or tracking mode, and the data is not linked to you. Legal basis: your consent (Art. 6(1)(a) GDPR; for access to information on your device, § 25(1) TDDDG). You can withdraw it at any time with the same switch.</p>
+<p>The server runs on Hetzner Online GmbH hosting in Germany (Nuremberg), behind Cloudflare, which relays your connection and sees its IP address in transit. We do not store the IP address; the server keeps it in memory only to limit request rates. Apple delivers the notification through its push service and receives the push code and the text "Morning check-in".</p>
+<p>We delete the row when you turn the switch off, when you use Delete all data in Cynthe, when Apple reports the push code as invalid, and at the latest 30 days after your phone last updated it.</p>
+<h2>8. Optional analytics and crash reports</h2>
+<p>When you first use Cynthe, it asks whether you want to share usage analytics and crash reports. Nothing is selected in advance, and Cynthe works the same if you choose "Not now". Before you answer, nothing is sent or stored. Events from before the answer are kept in memory only and dropped if you say no. Sharing is for people aged 16 and over.</p>
+<h3>What is sent</h3>
+<ul>
+<li>Usage events with a fixed name and a few fixed values, with no free text: which step of the setup was shown, that the Plus offer was shown and from where (for example onboarding, Insights, Settings), that a free trial started, that something was logged and by which route (app, widget, Lock Screen widget, Control Center, Action button or Siri, never what), that a report was exported as PDF or CSV, that one of two reminders (period or daily log) was switched on, which tab (Today, Calendar, Insights, Settings) was opened, and that the app was opened (at most once a day, with the install week, a rough range of days since install, your plan (free, trial, yearly or lifetime) and the app version).</li>
+<li>The analytics software also adds basic details about the app and the phone to each event, such as the app version, iOS version, device model, language, time zone and screen size.</li>
+<li>Crash reports: the technical error (type and stack trace, without the error message text), device model, iOS version, app version, the update channel, and a short trail of what the app did before the crash (such as screen changes and network requests), without text you entered. No screenshots.</li>
+</ul>
+<h3>What is never sent</h3>
+<ul>
+<li>Periods, cycle dates, cycle lengths or predictions.</li>
+<li>Symptoms, moods, notes, temperatures, test results or pill entries.</li>
+<li>Your tracking mode.</li>
+<li>Data from Apple Health.</li>
+<li>Your name, e-mail address or location.</li>
+</ul>
+<h3>Identifiers and IP address</h3>
+<p>Cynthe uses no lasting ID. The random ID attached to usage events is replaced every day, before the first event of a new day. No user profile is created. Because it is a random daily ID that we could in principle link to events of the same day, we treat it as pseudonymous, not anonymous. PostHog is set to discard your IP address and not to look up a location. Sentry is set not to store it.</p>
+<h3>Providers</h3>
+<p>Usage events go to PostHog (EU cloud). Crash reports go to Sentry (EU region, Germany). Both act as our processors. The sharing screen at first start lists the same purposes.</p>
+<h3>Withdraw consent</h3>
+<p>Open Settings &gt; Privacy &amp; data and switch off "Share usage data", "Send crash reports" or both. Withdrawal works from then on. Data sent earlier stays lawful.</p>
+<h2>9. Purchases</h2>
+<p>Cynthe Plus is bought through the App Store: a yearly subscription (new subscribers may get a 7-day free trial; an introductory first-year price may be offered) or a one-time lifetime purchase. Apple handles payment, receipts, cancellation and refunds. Apple is an independent controller for this and has its own privacy policy. We receive no payment details from Apple.</p>
+<p>To check whether you own Plus, Cynthe uses RevenueCat. It starts when the app starts, whatever you chose for analytics, because Cynthe must know whether Plus is on to work as you expect. RevenueCat receives a random app user ID it creates (pseudonymous, not linked to your name) and your purchase receipts. Like any internet service it also sees your IP address. We send it no account, no attributes and no health data.</p>
+<p>If you leave the trial reminder on, Cynthe schedules one local notification two days before the trial ends. It is made on your phone and is not sent from a server.</p>
+<h2>10. Update checks</h2>
+<p>Cynthe can fetch small fixes over the air from Expo (EAS Update). It checks when the app opens. To deliver a fix, Expo receives your IP address and device and app information, such as the app version and operating system. Expo acts as our processor. This does not depend on your analytics choice.</p>
+<h2>11. Feedback e-mail</h2>
+<p>"Send feedback" (Settings &gt; Support) opens your Mail app with a message to business.anilsoylu@gmail.com. It is pre-filled with the app version, your device model and the iOS version, and nothing from your entries. You can edit or delete that text, and you decide whether to send it. If you send it, we receive your e-mail address and what you write, and our email provider processes it. We use it to answer you and delete it when we no longer need it. Please do not include health data.</p>
+<h2>12. Legal bases</h2>
+<ul>
+<li>Analytics and crash reports: your consent, Art. 6(1)(a) GDPR. For storing or reading information on your device, § 25(1) TDDDG.</li>
+<li>Morning check-in server: your consent, Art. 6(1)(a) GDPR and § 25(1) TDDDG.</li>
+<li>Purchases through Apple and RevenueCat: performance of a contract, Art. 6(1)(b) GDPR. Reading your purchase status on the device is strictly necessary for the service you asked for, § 25(2) No. 2 TDDDG.</li>
+<li>Update checks by Expo: our legitimate interest in delivering fixes, Art. 6(1)(f) GDPR. You can object (see section 15).</li>
+<li>Feedback e-mail: our legitimate interest in answering you, Art. 6(1)(f) GDPR.</li>
+<li>Health logs on your device: we do not receive them, so we do not process them as a controller.</li>
+</ul>
+<h2>13. Recipients and transfers outside the EU</h2>
+<ul>
+<li>PostHog Inc. (analytics, processor)</li>
+<li>Functional Software Inc., which operates Sentry (crash reports, processor)</li>
+<li>650 Industries Inc., which operates Expo (update delivery, processor)</li>
+<li>RevenueCat Inc. (purchase status, processor)</li>
+<li>Hetzner Online GmbH (hosting of the morning check-in server in Germany, processor)</li>
+<li>Cloudflare Inc. (connection proxy for the morning check-in server, processor)</li>
+<li>Our email provider (feedback e-mail, processor)</li>
+<li>Apple (App Store purchases and push delivery, independent controller)</li>
+</ul>
+<p>PostHog, Sentry, Expo, RevenueCat and Cloudflare are based in the USA. PostHog and Sentry data is stored in the EU. Where a provider is certified under the EU-US Data Privacy Framework, the transfer relies on that. Otherwise it relies on the EU Standard Contractual Clauses. We use each processor's standard data processing agreement.</p>
+<h2>14. Storage period and deleting your data</h2>
+<p>Logs on your device stay until you delete them. "Delete all data" (Settings &gt; Privacy &amp; data &gt; Data &amp; backup) removes everything Cynthe stores on your phone: the database, the safety copies made before app updates, scheduled and delivered notifications, your analytics choice, the random IDs the analytics software stored on your phone, the widget data and your morning check-in registration with our server. The database file is then rebuilt, so deleted entries do not stay in its free space. If a copy cannot be removed, Cynthe tells you, and you can run Delete all data again. If you turn on "Also remove Cynthe's data from Apple Health", it removes what Cynthe saved there too. If the server cannot be reached, the server deletes the registration after 30 days. Backup files, CSV files and PDF reports you saved or shared stay where you put them, and so do Health entries you chose to keep. Deleting the app removes the app's data from your phone.</p>
+<p>Analytics and crash data are kept only as long as the provider's retention period allows. Purchase records stay with Apple and RevenueCat as long as needed for the purchase.</p>
+<h2>15. Your rights</h2>
+<p>You have the right to:</p>
+<ul>
+<li>access (Art. 15), rectification (Art. 16), erasure (Art. 17) and restriction (Art. 18) of your data;</li>
+<li>data portability (Art. 20);</li>
+<li>object to processing based on legitimate interest (Art. 21);</li>
+<li>withdraw consent at any time (Art. 7(3)).</li>
+</ul>
+<p>Write to business.anilsoylu@gmail.com. We can only find data tied to you if we hold it; the daily random ID cannot be linked back to you. Your health logs are on your phone, where you can export or delete them yourself.</p>
+<p>You can complain to a supervisory authority, for example the one in the country where you live or work.</p>
+<h2>16. No automated decisions, ads or selling</h2>
+<p>Cynthe makes no automated decisions about you. Predictions are estimates shown to you, and nothing happens because of them. Cynthe has no ads, no ad tracking and does not sell data.</p>
+<h2>17. Children</h2>
+<p>Cynthe is not directed at children. Sharing analytics and crash reports is for people aged 16 and over. If you are younger, choose "Not now".</p>
+<h2>18. Changes</h2>
+<p>If we change how Cynthe handles data, we update this page and its date. If a change needs your consent, the app asks again.</p>
+</main>
+<footer>
+<ul>
+<li><a href="../">Support</a></li>
+<li><a href="../help/">Help</a></li>
+<li><a href="./">Privacy</a></li>
+<li><a href="../terms/">Terms</a></li>
+<li><a href="../medical/">Medical note</a></li>
+<li><a href="../de/privacy/">Datenschutz</a></li>
+<li><a href="../impressum/">Impressum</a></li>
+</ul>
+</footer>
+</body>
+</html>
