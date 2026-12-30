@@ -24,7 +24,7 @@
       <main>
         <h1>President Factory Privacy Policy</h1>
         <p class="meta">
-          Effective 26 December 2026. This version describes version 1.0 of
+          Effective 31 December 2026. This version describes version 1.0 of
           President Factory and later. The TestFlight builds before it, up to
           build 8, did not ask about statistics first: there they were on until
           switched off in Settings. The game was called Incumbent while it was
@@ -92,13 +92,20 @@
         <p>
           Every event also carries the app version, the update version, the game language, the iOS version and whether the build is
           a test build. The app-start event adds the device family (for example
-          "iPhone 15"), not the exact model. The time of an event is rounded down
-          to the hour.
+          "iPhone 15"), not the exact model. The start of a session is rounded down
+          to the hour, and the time of each event is counted from there. So I can
+          see the order of the events in a session and the time between them, but
+          the real time of day only to within an hour.
         </p>
         <p>
-          <strong>No identifier.</strong> The statistics carry no ID for you or
-          your device. Each event gets a new random ID that is used for that
-          event only, so two events cannot be tied together or to you. Numbers
+          <strong>No identifier for you or your device.</strong> The events of
+          one session share a random ID, so that I can see the steps of a session
+          in order, for example where players stop. A session is one visit to the
+          game; coming back within a minute continues it. The next session gets a
+          new random ID, so the ID does not connect your sessions to each other,
+          to your device or to you. Versions of the game released before this
+          policy took effect use a new ID for every event instead, and round the
+          time of every event down to the hour. Numbers
           such as how many days you have played are counted on your iPhone and
           sent only as counts. The statistics use neither the advertising
           identifier nor the vendor identifier. Events are sent with location
@@ -221,7 +228,7 @@
         <p>
           Statistics and error reports are kept by PostHog and Sentry under
           their own retention schedules, linked above. Because they carry no
-          identifier, they cannot be traced back
+          identifier for you or your device, they cannot be traced back
           to a person, so they cannot be looked up or deleted for one on
           request.
         </p>
